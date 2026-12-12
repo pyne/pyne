@@ -2112,7 +2112,7 @@ class MeshSetIterator(object):
             self.pos, value = self.pos + 1, self.entities[self.pos]
             return value
 
-    # for Python2 compatability
+    # for Python2 compatibility
     def next(self):
         return self.__next__()
 
